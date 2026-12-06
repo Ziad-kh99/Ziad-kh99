@@ -1,6 +1,6 @@
 ### Hi there, I'm Ziad 👋
 
-A passionate IT Specialist | Sys-Admin and DevOps Enthusiast | Lifelong Learner<be>
+A passionate IT Professional | Sys-Admin and DevOps Enthusiast | Lifelong Learner<be>
 ## 🚀 About Me
 - 🔭 I’m currently working as an IT Specialist.
 - 🌱 I'm currently immersing myself in **System Administration** best practices and **DevOps** methodologies, with a strong focus on automation and infrastructure as code.
